@@ -30,7 +30,6 @@ A curated list of awesome Lisp Machine and Lisp Operating System stuff.
 - [Links](http://fare.tunes.org/LispM.html) - About LISP Machines.
 - [DIY](https://www.jwz.org/blog/2016/11/dick-tracy-wrist-mounted-lisp-machine/) - Dick Tracy Wrist-Mounted Lisp Machine.
 - [What is a Lisp machine](https://www.quora.com/What-is-a-lisp-machine-and-what-is-so-great-about-them) - What is a Lisp machine and what is so great about them?
-- [Scheme Machine](http://burgerrg.github.io/TR413.pdf) - The Scheme Machine.
 - [K-machine](http://fare.tunes.org/tmp/emergent/kmachine.htm) - Lisp Machine Inc. K-machine.
 - [Symbolics](http://lispm.de/symbolics-lisp-machine-ergonomics) - Ergonomics of the Symbolics Lisp Machine - Reflections on the Developer Productivity.
 - [Ideas](https://luksamuk.codes/posts/lispm-001.html) - Early Ideas: A Modern Lisp Machine from Scratch.
